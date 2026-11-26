@@ -3,7 +3,7 @@ import type { PrintableCVData } from '../types/printableCV';
 export const printableCVDataEN: PrintableCVData = {
   personal: {
     fullName: "Piotr Deręgowski",
-    title: "FMCG | Key Accounts | Commercial Leadership",
+    title: "FMCG | Sales Management | Key Account & Business Development",
     location: "Warsaw, Poland",
     phonePlaceholder: "+48 500 000 000",
     emailPlaceholder: "piotr.deregowski@email.com",
@@ -29,13 +29,13 @@ export const printableCVDataEN: PrintableCVData = {
         company: "North Coast S.A.",
         period: "2023–2024",
         location: "Warsaw, Poland",
-        scope: "Modern retail networks: Auchan, Duka, Carrefour, Selgros | Spirits, Wine, Non-Alcoholic",
+        scope: "Modern retail networks: Auchan, Carrefour, Duka | Spirits, Wine, Non-Alcoholic",
         highlights: [
-          "Managed strategic commercial relationships and annual negotiations across retail chains in spirits, wine, and non-alcoholic categories.",
-          "Initiated and secured direct supplier cooperation with Carrefour in the non-alcoholic beverages segment.",
-          "Doubled listed wine SKUs at Auchan within two years through range optimization and category management.",
-          "Formulated and executed joint customer business plans, sales targets, promotional campaigns, and wine festival presentations.",
-          "Collaborated closely with Trade Marketing, Finance, and Logistics departments to protect margins and ensure fulfillment reliability.",
+          "Managed commercial relationships and conducted annual negotiations with retail chains across spirits, wine, and non-alcoholic beverage categories.",
+          "Established and successfully implemented direct supplier cooperation with Carrefour in the non-alcoholic beverages segment.",
+          "Doubled the number of listed wine SKUs at Auchan within two years through assortment optimization and category management.",
+          "Co-developed and executed annual sales plans, promotional campaigns, In&Out initiatives, and participation in wine fairs and festivals.",
+          "Worked closely with Trade Marketing, Finance, and Logistics to protect margins and profitability while ensuring timely supply chain execution.",
         ],
       },
       {
@@ -44,12 +44,14 @@ export const printableCVDataEN: PrintableCVData = {
         company: "CEDC International",
         period: "2017–2020",
         location: "Warsaw, Poland",
-        scope: "B2B client portfolio, retail chains & regional distributors",
+        scope: "B2B Clients, Specialty Liquor Stores & Regional Distributors",
         highlights: [
-          "Formulated and delivered revenue targets across B2B clients, modern retail chains, and regional wholesale partners.",
-          "Monitored and optimized marketing budget allocations, promotional trade calendars, and commercial terms compliance.",
-          "Developed active customer networks and coordinated cross-channel execution directly with regional field sales teams.",
-        ],
+          "Developed sales across a territory covering approximately half of Poland, working with B2B clients, specialist liquor stores, and local distributors.",
+          "Actively acquired new customers and expanded the customer base, increasing the number of active accounts from approximately 10 to 100 within 18 months.",
+          "Sold, introduced, and developed premium and super-premium product portfolios, including new product launches and limited editions.",
+          "Delivered sales and value targets, managed margins and profitability, monitored the marketing budget, and planned and implemented promotional activities.",
+          "Collaborated with Trade Marketing, Marketing, Brand Managers, Finance, and Logistics to drive sales growth, marketing initiatives, and business objectives."
+        ]
       },
       {
         id: "exp-03",
@@ -57,12 +59,14 @@ export const printableCVDataEN: PrintableCVData = {
         company: "Eurocash S.A. – Premium Distributors",
         period: "2015–2017",
         location: "Warsaw, Poland",
-        scope: "Regional sales territory | Direct leadership of 12-person sales team",
+        scope: "Regional Sales Management | Direct Leadership of a 12-Person Sales Team",
         highlights: [
-          "Directly led, coached, and managed a 12-person regional sales team; directed territory recruitment and onboarding.",
-          "Planned regional commercial activities and governed sales quotas, margin targets, and qualitative KPIs.",
-          "Managed producer relationships, local distributor partnerships, promotional trade budgets, and logistical processes.",
-        ],
+          "Managed a team of 12 Sales Representatives and held responsibility for sales performance across the Warsaw–Radom–Płock region.",
+          "Developed monthly sales plans and targets for the team, covering sales value, margins, active customer development, and new product implementation, while monitoring and driving target achievement.",
+          "Conducted direct commercial negotiations with key customers, distributors, and local retail chains to drive sales growth and build long-term business relationships.",
+          "Built and maintained relationships with manufacturers across spirits and beer categories, developing and implementing region-specific promotional activities beyond nationwide campaigns.",
+          "Managed the promotional budget and collaborated with Marketing, Trade Marketing, Finance, and Logistics departments to plan and execute sales-supporting initiatives."
+        ]
       },
       {
         id: "exp-02",
@@ -77,18 +81,6 @@ export const printableCVDataEN: PrintableCVData = {
           "Managed customer inventory stock levels, order delivery coordination, and long-term client retention.",
         ],
       },
-      {
-        id: "exp-01",
-        role: "Sales Representative",
-        company: "Verte sp. z o.o.",
-        period: "2004–2006",
-        location: "Warsaw, Poland",
-        scope: "Retail clients and national press distribution networks (Empik)",
-        highlights: [
-          "Managed direct retail relationships and specialized press retail networks, including key partner Empik.",
-          "Introduced new product lines, optimized point-of-sale display presence, negotiated terms, and oversaw timely receivables collection.",
-        ],
-      },
     ],
   },
   education: {
@@ -96,7 +88,8 @@ export const printableCVDataEN: PrintableCVData = {
     items: [
       {
         id: "edu-01",
-        institution: "Random School",
+        institution: "Studium Hotelarsko-Gastronomiczne",
+        details: "Food Service Technology"
       },
     ],
   },
@@ -176,9 +169,9 @@ export const printableCVDataEN: PrintableCVData = {
         title: "Digital Tools & Applied AI",
         skills: [
           "AI practical business applications (Google & SGH)",
-          "Advanced Microsoft Excel (commercial modeling & reporting)",
+          "Microsoft Excel (commercial modeling & reporting)",
           "Modern web technologies (JavaScript, React, Git)",
-          "Sales CRM & ERP business applications",
+          "Sales CRM business applications",
         ],
       },
     ],

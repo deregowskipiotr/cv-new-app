@@ -273,6 +273,7 @@ export const PrintableCV: React.FC<PrintableCVProps> = ({
                   <div key={item.id} className="text-[10.5px] leading-tight">
                     <div className="flex items-baseline justify-between gap-2">
                       <span className="font-bold text-zinc-900">{item.institution}</span>
+                      <span className="font-semibold text-[#A67C2E] shrink-0 text-[9.5px]">{item.details}</span>
                       {item.period && (
                         <span className="font-semibold text-zinc-600 shrink-0 text-[9.5px] font-mono">{item.period}</span>
                       )}

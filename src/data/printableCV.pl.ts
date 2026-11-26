@@ -3,11 +3,11 @@ import type { PrintableCVData } from '../types/printableCV';
 export const printableCVDataPL: PrintableCVData = {
   personal: {
     fullName: "Piotr Deręgowski",
-    title: "FMCG | Kluczowi Klienci | Przywództwo Handlowe",
+    title: "FMCG | Zarządzanie sprzedażą | Kluczowi klienci i rozwój biznesu",
     location: "Warszawa, Polska",
-    phonePlaceholder: "+48 500 000 000",
-    emailPlaceholder: "piotr.deregowski@email.com",
-    linkedIn: "linkedin.com/in/piotr-deregowski",
+    phonePlaceholder: "+48 667 982 767",
+    emailPlaceholder: "deregowskipiotr@interia.pl",
+    linkedIn: "linkedin.com/in/piotr-deręgowski-5717701a1",
     photoUrl: "/images/cv-image.png",
   },
   summary: {
@@ -29,13 +29,13 @@ export const printableCVDataPL: PrintableCVData = {
         company: "North Coast S.A.",
         period: "2023–2024",
         location: "Warszawa, Polska",
-        scope: "Nowoczesne sieci handlowe: Auchan, Duka, Carrefour, Selgros | Alkohole mocne, wina, napoje bezalkoholowe",
+        scope: "Nowoczesne sieci handlowe: Auchan, Carrefour, Duka | Alkohole mocne, wina, napoje bezalkoholowe",
         highlights: [
-          "Zarządzanie relacjami handlowymi i prowadzenie rocznych negocjacji z sieciami detalicznymi w kategoriach alkoholi, win i napojów bezalkoholowych.",
+          "Zarządzanie relacjami handlowymi i prowadzenie rocznych negocjacji z sieciami handlowymi w kategoriach alkoholi, win i napojów bezalkoholowych.",
           "Nawiązanie i skuteczne wdrożenie bezpośredniej współpracy z siecią Carrefour w segmencie napojów bezalkoholowych.",
           "Dwukrotne zwiększenie liczby indeksów (SKU) win w sieci Auchan w ciągu dwóch lat dzięki optymalizacji asortymentu i category managementowi.",
-          "Współtworzenie i realizacja rocznych planów sprzedaży (JBP), akcji promocyjnych oraz obecności na targach i festiwalach wina.",
-          "Ścisła współpraca z działami Trade Marketingu, Finansów i Logistyki w celu ochrony marż i terminowości łańcucha dostaw.",
+          "Współtworzenie i realizacja rocznych planów sprzedaży, akcji promocyjnych, In&Out oraz obecności na targach i festiwalach wina.",
+          "Ścisła współpraca z działami Trade Marketingu, Finansów i Logistyki w celu ochrony marży, rentowności i terminowości łańcucha dostaw.",
         ],
       },
       {
@@ -44,11 +44,13 @@ export const printableCVDataPL: PrintableCVData = {
         company: "CEDC International",
         period: "2017–2020",
         location: "Warszawa, Polska",
-        scope: "Portfel klientów B2B, sieci handlowe i dystrybutorzy regionalni",
+        scope: "Portfel klientów B2B, specjalistyczne sklepy alkoholowe, dystrybutorzy regionalni",
         highlights: [
-          "Realizacja planów przychodowych i marżowych we współpracy z klientami B2B, sieciami handlowymi oraz hurtowniami regionalnymi.",
-          "Nadzorowanie i optymalizacja budżetów promocyjnych, kalendarzy handlowych oraz dyscypliny warunków umownych.",
-          "Rozwijanie sieci klientów i koordynacja egzekucji handlowej w bezpośredniej współpracy z zespołami sił sprzedaży w terenie.",
+          "Rozwój sprzedaży na obszarze obejmującym około połowy Polski poprzez współpracę z klientami B2B, specjalistycznymi sklepami alkoholowymi oraz lokalnymi dystrybutorami.",
+          "Aktywne pozyskiwanie nowych klientów i rozwój bazy handlowej – wzrost liczby aktywnych klientów z około 10 do 100 w ciągu 1,5 roku.",
+          "Sprzedaż, wdrażanie i rozwój portfolio produktów premium i super-premium, w tym nowości produktowych oraz edycji limitowanych.",
+          "Realizacja celów sprzedażowych i wartościowych, zarządzanie marżą i rentownością, nadzór nad budżetem marketingowym oraz planowanie i wdrażanie działań promocyjnych.",
+          "Współpraca z działami Trade Marketingu, Marketingu, Brand Managerami, Finansów i Logistyki w zakresie rozwoju sprzedaży, aktywności marketingowych i realizacji celów biznesowych."
         ],
       },
       {
@@ -57,12 +59,14 @@ export const printableCVDataPL: PrintableCVData = {
         company: "Eurocash S.A. – Premium Distributors",
         period: "2015–2017",
         location: "Warszawa, Polska",
-        scope: "Regionalny obszar sprzedaży | Bezpośrednie kierowanie 12-osobowym zespołem handlowym",
+        scope: "Regionalny obszar sprzedaży | Bezpośrednie kierowanie 12-osobowym zespołem handlowym | Region: Warszawa, Radom, Płock",
         highlights: [
-          "Bezpośrednie zarządzanie, coaching i rozwój 12-osobowego regionalnego zespołu sprzedaży; rekrutacja i wdrażanie handlowców.",
-          "Planowanie regionalnych działań handlowych, wyznaczanie i kontrola realizacji planów sprzedażowych, marż oraz wskaźników jakościowych (KPI).",
-          "Budowanie relacji z producentami i lokalnymi dystrybutorami, zarządzanie regionalnym budżetem promocyjnym i logistyką.",
-        ],
+          "Zarządzanie 12-osobowym zespołem Przedstawicieli Handlowych oraz odpowiedzialność za wyniki sprzedaży w regionie Warszawa–Radom–Płock.",
+          "Tworzenie miesięcznych planów sprzedaży dla podległego zespołu, obejmujących realizację celów wartościowych i marżowych, rozwój bazy aktywnych klientów oraz wdrażanie nowych produktów, a także monitorowanie i egzekwowanie ich realizacji.",
+          "Prowadzenie bezpośrednich negocjacji handlowych z kluczowymi klientami, dystrybutorami oraz lokalnymi sieciami handlowymi w celu rozwoju sprzedaży i budowania długofalowych relacji biznesowych.",
+          "Budowanie i rozwijanie relacji z producentami z kategorii alkoholi mocnych i piw oraz przygotowywanie i wdrażanie dedykowanych działań promocyjnych dla regionu, wykraczających poza ogólnopolskie kampanie handlowe.",
+          "Zarządzanie budżetem promocyjnym oraz współpraca z działami Marketingu, Trade Marketingu, Finansów i Logistyki w zakresie planowania i realizacji działań wspierających sprzedaż."
+        ]
       },
       {
         id: "exp-02",
@@ -70,23 +74,11 @@ export const printableCVDataPL: PrintableCVData = {
         company: "Carey Agri / CEDC / Eurocash S.A.",
         period: "2006–2015",
         location: "Warszawa, Polska",
-        scope: "Sektor gastronomiczny: hotele, restauracje, kluby, catering",
+        scope: "Sektor gastronomiczny HoReCa: hotele, restauracje, kluby, catering",
         highlights: [
           "Negocjowanie umów handlowych, cenników i warunków płatności w szerokim portfelu prestiżowych klientów kanału HoReCa.",
           "Wprowadzanie marek premium do wiodących lokali gastronomicznych, budowanie dystrybucji numerycznej i ważonej.",
           "Bieżące monitorowanie stanów magazynowych u klientów, koordynacja zamówień i budowanie długofalowej lojalności.",
-        ],
-      },
-      {
-        id: "exp-01",
-        role: "Przedstawiciel Handlowy",
-        company: "Verte sp. z o.o.",
-        period: "2004–2006",
-        location: "Warszawa, Polska",
-        scope: "Klienci detaliczni i ogólnopolskie sieci salonów prasowych (Empik)",
-        highlights: [
-          "Obsługa bezpośrednich klientów detalicznych oraz kluczowych sieci sprzedaży prasy i książek, w tym salonów Empik.",
-          "Wprowadzanie nowych linii produktowych, dbałość o standardy ekspozycji (merchandising), negocjacje handlowe i kontrola spływu należności.",
         ],
       },
     ],
@@ -96,7 +88,8 @@ export const printableCVDataPL: PrintableCVData = {
     items: [
       {
         id: "edu-01",
-        institution: "Random School",
+        institution: "Studium Hotelarsko-Gastronomiczne",
+        details: "Technolog Żywienia Zbiorowego"
       },
     ],
   },
@@ -176,9 +169,9 @@ export const printableCVDataPL: PrintableCVData = {
         title: "Narzędzia Cyfrowe i Zastosowanie AI",
         skills: [
           "Praktyczne zastosowania AI w biznesie (Google & SGH)",
-          "Zaawansowany Microsoft Excel (modele handlowe i raporty)",
+          "Microsoft Excel (modele handlowe i raporty)",
           "Nowoczesne technologie webowe (JavaScript, React, Git)",
-          "Systemy CRM i ERP w środowisku sprzedaży",
+          "System CRM w środowisku sprzedaży",
         ],
       },
     ],
